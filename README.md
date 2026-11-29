@@ -36,22 +36,22 @@ Total: **35,656** lines of code across **186** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,281 · **Forks**: 95 · **Open issues**: 58 · **Contributors**: 20
+- **Stars**: 1,281 · **Forks**: 96 · **Open issues**: 58 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 224 · **Open PRs**: 2 · **Closed issues**: 54 · **Open issues**: 4 · **Commits**: 788
+- **Releases**: 170 · **Merged PRs**: 224 · **Open PRs**: 3 · **Closed issues**: 54 · **Open issues**: 4 · **Commits**: 788
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 7 | 12 | 2 | 0 | 0 | 18 |
-| 90d | 2026-08-30 | 13 | 19 | 2 | 0 | 0 | 33 |
-| last180d | 2026-06-01 | 26 | 37 | 2 | 3 | 0 | 67 |
-| 360d | 2025-12-03 | 100 | 156 | 2 | 23 | 2 | 266 |
-| last720d | 2024-12-08 | 100 | 224 | 2 | 54 | 4 | 788 |
+| 30d | 2026-10-30 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 7 | 12 | 3 | 0 | 0 | 18 |
+| 90d | 2026-08-31 | 12 | 19 | 3 | 0 | 0 | 29 |
+| last180d | 2026-06-02 | 26 | 37 | 3 | 3 | 0 | 67 |
+| 360d | 2025-12-04 | 100 | 156 | 3 | 23 | 2 | 264 |
+| last720d | 2024-12-09 | 100 | 224 | 3 | 54 | 4 | 788 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for ccmanager lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:30:47Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:37:45Z._
