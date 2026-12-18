@@ -36,7 +36,7 @@ Total: **35,656** lines of code across **186** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,291 · **Forks**: 98 · **Open issues**: 58 · **Contributors**: 20
+- **Stars**: 1,292 · **Forks**: 98 · **Open issues**: 58 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **35,656** lines of code across **186** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 3 | 3 | 2 | 0 | 0 | 5 |
-| 90d | 2026-09-18 | 8 | 13 | 3 | 0 | 0 | 20 |
-| last180d | 2026-06-20 | 24 | 36 | 3 | 3 | 0 | 61 |
-| 360d | 2025-12-22 | 100 | 152 | 3 | 23 | 2 | 257 |
-| last720d | 2024-12-27 | 100 | 224 | 3 | 54 | 4 | 788 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 2 | 3 | 2 | 0 | 0 | 5 |
+| 90d | 2026-09-19 | 8 | 13 | 3 | 0 | 0 | 20 |
+| last180d | 2026-06-21 | 24 | 35 | 3 | 3 | 0 | 61 |
+| 360d | 2025-12-23 | 100 | 152 | 3 | 23 | 2 | 257 |
+| last720d | 2024-12-28 | 100 | 224 | 3 | 54 | 4 | 788 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for ccmanager lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:08:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:23:57Z._
