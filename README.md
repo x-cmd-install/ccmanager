@@ -46,12 +46,12 @@ Total: **35,656** lines of code across **186** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 2 | 8 | 0 | 1 | 2 |
-| last60d | 2026-11-01 | 0 | 2 | 8 | 0 | 1 | 2 |
-| 90d | 2026-10-02 | 7 | 14 | 9 | 0 | 1 | 20 |
-| last180d | 2026-07-04 | 19 | 30 | 9 | 2 | 1 | 53 |
-| 360d | 2026-01-05 | 93 | 139 | 9 | 19 | 3 | 236 |
-| last720d | 2025-01-10 | 100 | 226 | 9 | 54 | 5 | 790 |
+| 30d | 2026-12-02 | 0 | 2 | 8 | 0 | 1 | 2 |
+| last60d | 2026-11-02 | 0 | 2 | 8 | 0 | 1 | 2 |
+| 90d | 2026-10-03 | 7 | 14 | 9 | 0 | 1 | 20 |
+| last180d | 2026-07-05 | 19 | 30 | 9 | 2 | 1 | 53 |
+| 360d | 2026-01-06 | 93 | 139 | 9 | 19 | 3 | 236 |
+| last720d | 2025-01-11 | 100 | 226 | 9 | 54 | 5 | 790 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for ccmanager lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:45:14Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:01:48Z._
